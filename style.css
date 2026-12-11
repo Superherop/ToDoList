@@ -1,0 +1,50 @@
+.body{
+    background-color: rgba(199, 191, 182, 0.829);
+    
+}
+h1{
+    padding: 10px;
+    border-radius: 10%;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+#container{
+    display: flex;
+    justify-content: center;
+}
+form{
+    display: flex;
+    padding: 10px;
+    width: 500px;
+    ;
+
+}
+#todo-input{
+    width: 100%;
+    border-color: rgb(218, 217, 217);
+    outline: none;
+}
+#ter{
+    align-items: center;
+    display: flex;
+}
+#hozzaadas-gomb{
+    display: flex;
+    background-color: green;
+    margin-left: 5px;
+    border-radius: 5px;
+    color: aliceblue;
+}
+ul{
+    list-style: none;
+}
+button{
+    background-color:red;
+    color: white;
+    margin-left: 5px;
+    border-radius: 5px;
+}
+#input-checkbox{
+    margin-right: 10px;
+}

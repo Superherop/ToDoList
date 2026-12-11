@@ -11,12 +11,19 @@ h1{
 }
 #container{
     display: flex;
-    justify-content: center;
+    justify-content:center;
+}
+.listak{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 500px;
 }
 form{
     display: flex;
     padding: 10px;
-    width: 500px;
+    width: 600px;
+    border-radius: 10%;
     ;
 
 }
@@ -29,22 +36,37 @@ form{
     align-items: center;
     display: flex;
 }
-#hozzaadas-gomb{
-    display: flex;
-    background-color: green;
-    margin-left: 5px;
-    border-radius: 5px;
-    color: aliceblue;
-}
+
 ul{
+    display:flex;
+    flex-direction: column;
     list-style: none;
+    width: 500px; 
+    max-width: 100%;
+    align-items: stretch;
+    justify-content: stretch;
 }
+/*
 button{
     background-color:red;
     color: white;
     margin-left: 5px;
     border-radius: 5px;
 }
+    */
 #input-checkbox{
-    margin-right: 10px;
+    margin-right: 2px;
+    margin-left:5px;
+}
+#completed-list{
+    color: lightgrey;
+}
+
+li{
+    display: flex;
+    /* width: 500px; */
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+    text-align: left;
 }

@@ -59,16 +59,18 @@ todoForm.addEventListener("submit", async function(event) {
 function render(snaphsot){
     todoList.innerHTML="";
     completedList.innerHTML="";
-
-    if (!snaphsot.exists()){
-        todoList.textContent="Még üres a teendőzsák!";
-        return;
-    }
+    let aktivDb =0;
+    let elvegzettDb=0;
     snaphsot.forEach(function(item) {
         const todo = item.val();
         const key = item.key;
+        if (!snaphsot.exists()){
+            todoList.textContent="Nincs teendő"
+        }
 
         const li = document.createElement("li");
+        li.className="border border-dark border-1 rounded container-md"
+        
 
         const checkBox = document.createElement("input")
         checkBox.id="input-checkbox";
@@ -89,17 +91,39 @@ function render(snaphsot){
             span.classList.add("completed")
         }
         const deleteButton = document.createElement("button");
+        deleteButton.className="btn btn-danger";
+        deleteButton.style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
         deleteButton.textContent = "Törlés";
 
         deleteButton.addEventListener("click", async function(){
             await todosRef.child(key).remove();
 
         });
+        const bal = document.createElement("div");
         li.appendChild(checkBox);
         li.appendChild(span);
+        li.appendChild(bal);
         li.appendChild(deleteButton);
-        todoList.appendChild(li);
-    });
+
+        if (!todo.done){
+            todoList.appendChild(li);
+        }
+        else{
+            completedList.appendChild(li);
+        }
+
+        
+    }
+
+
+);
+        if (todoList.children.length === 0) {
+             todoList.textContent = "Nincs aktív teendő"
+        }
+        if (completedList.children.length === 0) {
+            completedList.textContent = "Még semmi sem elvégezve"
+        }
+
 
 }
 todosRef.on("value",render);

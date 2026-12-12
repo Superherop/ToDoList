@@ -86,13 +86,13 @@ function render(snaphsot){
 
         const span = document.createElement("span");
         span.textContent = todo.text;
+        span.title = todo.text;
 
         if (todo.done){
             span.classList.add("completed")
         }
         const deleteButton = document.createElement("button");
-        deleteButton.className="btn btn-danger m-2";
-        deleteButton.style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
+        deleteButton.className="btn btn-danger m-2 gomb-kicsi";
         deleteButton.textContent = "Törlés";
 
         deleteButton.addEventListener("click", async function(){
@@ -100,8 +100,9 @@ function render(snaphsot){
 
         });
         const bal = document.createElement("div");
-        li.appendChild(checkBox);
-        li.appendChild(span);
+        bal.className="bal";
+        bal.appendChild(checkBox);
+        bal.appendChild(span);
         li.appendChild(bal);
         li.appendChild(deleteButton);
 

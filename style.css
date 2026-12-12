@@ -11,6 +11,7 @@ h1{
 }
 hr{
     color: black;
+    align-self:stretch;
 }
 #container{
     display: flex;
@@ -25,12 +26,16 @@ hr{
 form{
     display: flex;
     padding: 10px;
+    align-items: stretch;
+    justify-content: space-between;
     /* width: 600px; */
-    border-radius: 10%;
+    /* border-radius: 10%; */
     ;
 
 }
 #todo-input{
+    display: flex;
+    align-items: stretch;
     /* width: 100%; */
     border-color: rgb(218, 217, 217);
     outline: none;
@@ -49,12 +54,10 @@ ul{
     align-items: stretch;
     justify-content: stretch;
 }
-/*
-button{
-    background-color:red;
-    color: white;
-    margin-left: 5px;
-    border-radius: 5px;
+.gomb-kicsi {
+    --bs-btn-padding-y: .25rem;
+    --bs-btn-padding-x: .5rem;
+    --bs-btn-font-size: .75rem;
 }
     */
 #input-checkbox{
@@ -72,4 +75,18 @@ li{
     align-items: center;
     margin-top: 5px;
     text-align: left;
+    text-overflow:ellipsis;
+}
+span {
+    overflow: hidden;
+    text-overflow:ellipsis;
+    white-space: nowrap;
+     flex: 1;  
+}
+.bal {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    overflow: hidden;
+    min-width: 0;  /* ← ez a kulcs! flex elemek alapból nem engedik a zsugorodást */
 }

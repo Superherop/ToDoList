@@ -91,7 +91,7 @@ function render(snaphsot){
             span.classList.add("completed")
         }
         const deleteButton = document.createElement("button");
-        deleteButton.className="btn btn-danger";
+        deleteButton.className="btn btn-danger m-2";
         deleteButton.style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;"
         deleteButton.textContent = "Törlés";
 

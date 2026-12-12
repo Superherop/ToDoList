@@ -9,6 +9,9 @@ h1{
     color: white;
     text-align: center;
 }
+hr{
+    color: black;
+}
 #container{
     display: flex;
     justify-content:center;
@@ -17,18 +20,18 @@ h1{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 500px;
+    /* width: 500px; */
 }
 form{
     display: flex;
     padding: 10px;
-    width: 600px;
+    /* width: 600px; */
     border-radius: 10%;
     ;
 
 }
 #todo-input{
-    width: 100%;
+    /* width: 100%; */
     border-color: rgb(218, 217, 217);
     outline: none;
 }
@@ -41,8 +44,8 @@ ul{
     display:flex;
     flex-direction: column;
     list-style: none;
-    width: 500px; 
-    max-width: 100%;
+    /* width: 500px; 
+    max-width: 100%; */
     align-items: stretch;
     justify-content: stretch;
 }

@@ -1,5 +1,6 @@
 .body{
     background-color: rgba(199, 191, 182, 0.829);
+    font-size: smaller;
     
 }
 h1{
@@ -30,6 +31,7 @@ form{
     justify-content: space-between;
     /* width: 600px; */
     /* border-radius: 10%; */
+    font-size: smaller;
     ;
 
 }
@@ -88,6 +90,6 @@ span {
 
     flex: 1;
     overflow: hidden;
-    min-width: 0;  /* ← ez a kulcs! flex elemek alapból nem engedik a zsugorodást */
+    min-width: 0; 
 
 }

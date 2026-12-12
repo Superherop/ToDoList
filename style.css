@@ -59,9 +59,8 @@ ul{
     --bs-btn-padding-x: .5rem;
     --bs-btn-font-size: .75rem;
 }
-    */
-#input-checkbox{
-    margin-right: 2px;
+.input-checkbox{
+    margin-right: 10px;
     margin-left:5px;
 }
 #completed-list{
@@ -86,7 +85,9 @@ span {
 .bal {
     display: flex;
     align-items: center;
+
     flex: 1;
     overflow: hidden;
     min-width: 0;  /* ← ez a kulcs! flex elemek alapból nem engedik a zsugorodást */
+
 }

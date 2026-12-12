@@ -73,7 +73,7 @@ function render(snaphsot){
         
 
         const checkBox = document.createElement("input")
-        checkBox.id="input-checkbox";
+        checkBox.className="input-checkbox";
         checkBox.type="checkbox";
         checkBox.checked=todo.done;
 
